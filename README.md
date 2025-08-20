@@ -14,6 +14,7 @@ A curated collection of the best stuff from the Tauri ecosystem and community.
 ## Table of Contents
 
 - [Getting Started](#getting-started)
+  - [Learning Path](#learning-path)
   - [Guides & Tutorials](#guides--tutorials)
   - [Templates](#templates)
 - [Development](#development)
@@ -21,6 +22,7 @@ A curated collection of the best stuff from the Tauri ecosystem and community.
   - [Integrations](#integrations)
   - [Articles](#articles)
 - [Applications](#applications)
+  - [Beginner-Friendly](#beginner-friendly)
   - [Audio & Video](#audio--video)
   - [ChatGPT clients](#chatgpt-clients)
   - [Data](#data)
@@ -41,6 +43,21 @@ A curated collection of the best stuff from the Tauri ecosystem and community.
   - [Utilities](#utilities)
 
 ## Getting Started
+
+### Learning Path
+
+For those new to Tauri, here is a suggested path to get you started:
+
+1.  **Understand the fundamentals:** Start with the official Tauri documentation to grasp the core concepts.
+    - [Introduction](https://v2.tauri.app/start/) ![officially maintained] - Official introduction to Tauri.
+    - [Getting Started](https://v2.tauri.app/start/prerequisites/) ![officially maintained] - Official getting started with Tauri docs.
+2.  **Build your first app:** Follow along with a video tutorial to get hands-on experience.
+    - [Create Tauri App with React](https://www.youtube.com/watch?v=zawhqLA7N9Y&ab_channel=chrisbiscardi) ![youtube] - Chris Biscardi shows how easy it is to wire up a Rust crate with a JS module and communicate between them.
+3.  **Bootstrap a project:** Use a template to quickly scaffold a new application.
+    - [create-tauri-app](https://github.com/tauri-apps/create-tauri-app) ![officially maintained] - Rapidly scaffold your Tauri app.
+    - For a more opinionated starting point with a specific frontend framework, check out the [Templates](#templates) section. A good one to start with is [tauri-svelte-template](https://github.com/probablykasper/tauri-svelte-template).
+4.  **Explore real-world examples:** Look at the source code of some open-source Tauri applications to see how they are built.
+    - A good place to start is the ["Beginner-Friendly"](#beginner-friendly) section under "Applications".
 
 ### Guides & Tutorials
 
@@ -150,6 +167,14 @@ A curated collection of the best stuff from the Tauri ecosystem and community.
 
 ## Applications
 
+### Beginner-Friendly
+
+- [Alexandria](https://github.com/btpf/Alexandria) - Minimalistic cross-platform eBook reader.
+- [MD Viewer](https://github.com/kuyoonjo/md-viewer) - Cross-platform markdown viewer.
+- [Parchment](https://github.com/tywil04/parchment) - Simple local-only cross-platform text editor with basic markdown support.
+- [Pomodoro](https://github.com/g07cha/pomodoro) - Time management tool based on Pomodoro technique.
+- [Tauri Chess](https://github.com/jamessizeland/tauri-chess) - Implementation of Chess, logic in Rust and visualization in React.
+
 ### Audio & Video
 
 - [Ascapes Mixer](https://github.com/ilyaly/ascapes-mixer) - Audio mixer with three dedicated players for music, ambience and SFX for TTRPG sessions.
@@ -234,14 +259,13 @@ A curated collection of the best stuff from the Tauri ecosystem and community.
 
 ### Ebook readers
 
-- [Alexandria](https://github.com/btpf/Alexandria) - Minimalistic cross-platform eBook reader.
+- [Cloak](https://github.com/Xav1erSue/cloak) - A see-through mini reader for slacking off at work.
 - [Jane Reader](https://janereader.com) ![closed source] - Modern and distraction-free epub reader.
 - [Readest](https://github.com/chrox/readest) - Modern and feature-rich ebook reader designed for avid readers.
-- [Cloak](https://github.com/Xav1erSue/cloak) - A see-through mini reader for slacking off at work.
 
 ### Email & Feeds
 
-- [Alduin](https://alduin.stouder.io/) - Alduin is a free and open source RSS, Atom and JSON feed reader that allows you to keep track of your favorite websites.
+- [Alduin](https://alduinapp.github.io/) - Free and open source RSS, Atom and JSON feed reader that allows you to keep track of your favorite websites.
 - [Aleph](https://github.com/chezhe/aleph) - Aleph is an RSS reader & podcast client.
 - [BULKUS](https://github.com/KM8Oz/BULKUS) - Email validation software.
 - [Lettura](https://github.com/zhanglun/lettura) - Open-source feed reader for macOS.
@@ -290,7 +314,6 @@ A curated collection of the best stuff from the Tauri ecosystem and community.
 - [Retrom](https://github.com/JMBeresford/retrom) - Private cloud game library distribution server + frontend/launcher.
 - [Samira](https://github.com/jsnli/Samira) - Steam achievement manager for Linux.
 - [Steam Art Manager](https://github.com/Tormak9970/Steam-Art-Manager) - Tool for customizing the art of your Steam games.
-- [Tauri Chess](https://github.com/jamessizeland/tauri-chess) - Implementation of Chess, logic in Rust and visualization in React.
 - [Teyvat Guide](https://github.com/BTMuli/TeyvatGuide) - Game Tool for Genshin Impact player.
 - [Quadrant](https://github.com/mrquantumoff/quadrant/) - Tool for managing Minecraft mods and modpacks with the ability to use Modrinth and CurseForge.
 
@@ -337,11 +360,9 @@ A curated collection of the best stuff from the Tauri ecosystem and community.
 - [Handwriting keyboard](https://github.com/BigIskander/Handwriting-keyboard-for-Linux-tesseract) - Handwriting keyboard for Linux X11 desktop environment.
 - [JournalV](https://github.com/ahmedkapro/journalv) - Journaling app for your days and dreams.
 - [MarkFlowy](https://github.com/drl990114/MarkFlowy) - Modern markdown editor application with built-in ChatGPT extension.
-- [MD Viewer](https://github.com/kuyoonjo/md-viewer) - Cross-platform markdown viewer.
 - [MDX Notes](https://github.com/maqi1520/mdx-notes/tree/tauri-app) - Versatile WeChat typesetting editor and cross-platform Markdown note-taking software.
 - [Noor](https://noor.to/) ![closed source] - Chat app for high-performance teams. Designed for uninterrupted deep work and rapid collaboration.
 - [Notpad](https://github.com/Muhammed-Rahif/Notpad) - Cross-platform rich text editor with a notepad interface, enhanced with advanced features beyond standard notepad.
-- [Parchment](https://github.com/tywil04/parchment) - Simple local-only cross-platform text editor with basic markdown support.
 - [Semanmeter](https://yibiao.fun/) ![closed source] - OCR and document conversion software.
 - [Ubiquity](https://github.com/opensourcecheemsburgers/ubiquity) - Cross-platform markdown editor; built with Yew, Tailwind, and DaisyUI.
 - [HuLa](https://github.com/HuLaSpark/HuLa) - HuLa is a desktop instant messaging app built on Tauri+Vue3 (not just instant messaging).
@@ -366,13 +387,11 @@ A curated collection of the best stuff from the Tauri ecosystem and community.
 - [Kanri](https://github.com/trobonox/kanri) - Cross-platform, offline-first Kanban board app with a focus on simplicity and user experience.
 - [Kianalol](https://github.com/zxh3/kianalol) - Spotlight-like efficiency tool for swift website access.
 - [Kunkun](https://kunkun.sh/) - Cross-platform, extensible app launcher. Alternative to Alfred and Raycast.
-- [Link Saas](https://github.com/linksaas/desktop) - Efficiency tools for software development teams.
 - [MacroGraph](https://github.com/Brendonovich/macrograph) - Visual programming for content creators.
 - [MeadTools](https://github.com/ljreaux/meadtools-desktop) - All-in-one Mead, Wine, and Cider making calculator.
 - [mynd](https://github.com/Gnarus-G/mynd) - Quick and very simple todo-list management app for developers that live mostly in the terminal.
 - [Obliqoro](https://github.com/mrjackwills/obliqoro) - Oblique Strategies meets Pomodoro.
 - [PasteBar](https://github.com/PasteBar/PasteBarApp) - Limitless, Free Clipboard Manager for Mac and Windows. Effortless management of everything you copy and paste.
-- [Pomodoro](https://github.com/g07cha/pomodoro) - Time management tool based on Pomodoro technique.
 - [Qopy](https://github.com/0PandaDEV/Qopy) - The fixed Clipboard Manager for Windows and Mac.
 - [Remind Me Again](https://github.com/probablykasper/remind-me-again) - Toggleable reminders app for Mac, Linux and Windows.
 - [Runtime](https://github.com/runtime-org/runtime) ![v2] - AI taskmate for web & office tools.
@@ -380,7 +399,6 @@ A curated collection of the best stuff from the Tauri ecosystem and community.
 - [Tencent Yuanbao](https://yuanbao.tencent.com/) ![closed source] - Tencent Yuanbao is an AI application based on Tencent Hunyuan large model. It is an all-round assistant that can help you with writing, painting, copywriting, translation, programming, searching, reading and summarizing.
 - [TimeChunks](https://danielulrich.com/en/timechunks/) ![closed source] - Time tracking for freelancers without timers and HH:MM:SS inputs.
 - [WindowPet](https://github.com/SeakMengs/WindowPet) - Overlay app that lets you have adorable companions such as pets and anime characters on your screen.
-- [Zawee](https://zawee.net) ![closed source] - Experience the synergy of Kanban boards, note-taking, file sharing, and more, seamlessly integrated into one powerful application.
 - [Zenith](https://github.com/dewy01/Zenith) ![v1] - Whether you're looking to organize tasks, collaborate on projects, or keep track of important dates, Zenith has got you covered.
 - [ZeroLaunch-rs](https://github.com/ghost-him/ZeroLaunch-rs) - Focuses on app launching with error correction, supports full/pinyin/abbreviation searches. Features customizable interface and keyboard shortcuts.
 
@@ -395,7 +413,6 @@ A curated collection of the best stuff from the Tauri ecosystem and community.
 - [Authme](https://github.com/Levminer/authme) - Two-factor (2FA) authentication app for desktop.
 - [Calciumdibromid](https://codeberg.org/Calciumdibromid/CaBr2) - Generate "experiment wise safety sheets" in compliance to European law.
 - [Defguard](https://github.com/defguard/client) - WireGuard VPN destkop client with Two-factor (2FA) authentication.
-- [Gluhny](https://github.com/angeldollface/gluhny) A graphical interface to validate IMEI numbers.
 - [OneKeePass](https://github.com/OneKeePass/desktop) - Secure, modern, cross-platform and KeePass compatible password manager.
 - [Padloc](https://github.com/padloc/padloc) - Modern, open source password manager for individuals and teams.
 - [Secops](https://github.com/kunalsin9h/secops) - Ubuntu Operating System security made easy.
@@ -421,7 +438,6 @@ A curated collection of the best stuff from the Tauri ecosystem and community.
 - [Clipboard Record](https://github.com/lesterhnu/clipboard) - Record Clipboard Content.
 - [Dwall](https://github.com/dwall-rs/dwall) - Change the Windows desktop and lock screen wallpapers according to the sun's azimuth and altitude angles, just like on macOS.
 - [Fancy Screen Recorder](https://fancyapps.com/freebies/) ![closed source] - Record entire screen or a selected area, trim and save as a GIF or video.
-- [FanslySync](https://github.com/SticksDev/FanslySync) - Sync your Fansly data with 3rd party applications, securely!
 - [Flying Carpet](https://github.com/spieglt/flyingcarpet) - File transfer between Android, iOS, Linux, macOS, and Windows over auto-configured hotspot.
 - [Get Unique ID](https://github.com/hiql/get-unique-id-app) - Generates unique IDs for you to use in debugging, development, or anywhere else you may need a unique ID.
 - [Happy](https://github.com/thewh1teagle/happy) - Control HappyLight compatible LED strip with ease.
@@ -440,7 +456,6 @@ A curated collection of the best stuff from the Tauri ecosystem and community.
 - [Pachtop](https://pachtop.com/) - Modern Cross-platform system monitor 🚀
 - [Passwords](https://github.com/hiql/passwords-app) - A random password generator.
 - [Pavo](https://github.com/zhanglun/pavo) - Cross-platform desktop wallpaper application.
-- [Peekaboo](https://github.com/angeldollface/peekaboo) A graphical interface to display images.
 - [Pointless](https://github.com/kkoomen/pointless) - Endless drawing canvas.
 - [Pot](https://github.com/pot-app/pot-desktop) - Cross-platform Translation Software.
 - [RMBG](https://github.com/zhbhun/rmbg) - Cross-platform image background removal tool.
